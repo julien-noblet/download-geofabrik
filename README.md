@@ -186,12 +186,12 @@ Available Commands:
   mcp         Start Model Context Protocol (MCP) server for LLM integration
 
 Flags:
-  -c, --config string    config file (default is geofabrik.yml)
-  -h, --help             help for download-geofabrik
-      --quiet            Quiet mode
-  -s, --service string   Service to use (geofabrik, geofabrik-parse, openstreetmap.fr, geo2day, bbbike, movisda, planet.osm.ch, osm.kewl.lu, osm.fit.vutbr.cz, osmit-estratti, osm.kcwu.csie.org) (default "geofabrik")
-      --verbose          Verbose mode
-  -v, --version          version for download-geofabrik
+  -c, --config string          config file (default is geofabrik.yml)
+  -h, --help[=true|false]      help for download-geofabrik
+      --quiet[=true|false]     Quiet mode
+  -s, --service string         Service to use (geofabrik, geofabrik-parse, openstreetmap.fr, geo2day, bbbike, movisda, planet.osm.ch, osm.kewl.lu, osm.fit.vutbr.cz, osmit-estratti, osm.kcwu.csie.org) (default "geofabrik")
+      --verbose[=true|false]   Verbose mode
+  -v, --version[=true|false]   version for download-geofabrik
 
 Use "download-geofabrik [command] --help" for more information about a command.
 ```
