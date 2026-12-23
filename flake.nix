@@ -24,7 +24,7 @@
             pname = "download-geofabrik";
             version = "unstable";
             src = ./.;
-            vendorHash = "sha256-HQHIA5QmF0adYKAf945hD87NMuN5fqPQN0hkfd7yMqk=";
+            vendorHash = "sha256-iCjyltVlM+oyhEiwyU+NsJdB/3ByJsY7sLW59u+qDnk=";
             subPackages = [ "cmd/download-geofabrik" ];
             env.CGO_ENABLED = 0;
 
