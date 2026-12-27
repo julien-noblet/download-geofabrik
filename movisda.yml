@@ -617,10 +617,18 @@ elements:
             - geojson
             - osm.pbf
             - poly
-    ao-ccu:
-        id: ao-ccu
-        file: AO-CCU-latest
-        name: Cuando Cubango Province
+    ao-cdo:
+        id: ao-cdo
+        file: AO-CDO-latest
+        name: Cuando
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ao-cgo:
+        id: ao-cgo
+        file: AO-CGO-latest
+        name: Cubango
         files:
             - geojson
             - osm.pbf
@@ -697,6 +705,14 @@ elements:
             - geojson
             - osm.pbf
             - poly
+    ao-mle:
+        id: ao-mle
+        file: AO-MLE-latest
+        name: Moxico Leste
+        files:
+            - geojson
+            - osm.pbf
+            - poly
     ao-mox:
         id: ao-mox
         file: AO-MOX-latest
@@ -717,6 +733,14 @@ elements:
         id: ao-uig
         file: AO-UIG-latest
         name: Uíge Province
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ao-xxx:
+        id: ao-xxx
+        file: AO-XXX-latest
+        name: Icolo e Bengo Province
         files:
             - geojson
             - osm.pbf
@@ -4396,7 +4420,7 @@ elements:
     cl-ta:
         id: cl-ta
         file: CL-TA-latest
-        name: Tarapacа Region
+        name: Tarapacá Region
         files:
             - geojson
             - osm.pbf
@@ -5956,7 +5980,7 @@ elements:
     dz-01:
         id: dz-01
         file: DZ-01-latest
-        name: Adrar
+        name: Adrar Province
         files:
             - geojson
             - osm.pbf
@@ -5964,7 +5988,7 @@ elements:
     dz-02:
         id: dz-02
         file: DZ-02-latest
-        name: Chlef
+        name: Chlef Province
         files:
             - geojson
             - osm.pbf
@@ -5972,7 +5996,7 @@ elements:
     dz-03:
         id: dz-03
         file: DZ-03-latest
-        name: Laghouat
+        name: Laghouat Province
         files:
             - geojson
             - osm.pbf
@@ -5980,7 +6004,7 @@ elements:
     dz-04:
         id: dz-04
         file: DZ-04-latest
-        name: Oum El Bouaghi
+        name: Oum El Bouaghi Province
         files:
             - geojson
             - osm.pbf
@@ -5988,7 +6012,7 @@ elements:
     dz-05:
         id: dz-05
         file: DZ-05-latest
-        name: Batna
+        name: Batna Province
         files:
             - geojson
             - osm.pbf
@@ -5996,7 +6020,7 @@ elements:
     dz-06:
         id: dz-06
         file: DZ-06-latest
-        name: Bejaia
+        name: Bejaia Province
         files:
             - geojson
             - osm.pbf
@@ -6004,7 +6028,7 @@ elements:
     dz-07:
         id: dz-07
         file: DZ-07-latest
-        name: Biskra
+        name: Biskra Province
         files:
             - geojson
             - osm.pbf
@@ -6012,7 +6036,7 @@ elements:
     dz-08:
         id: dz-08
         file: DZ-08-latest
-        name: Bechar
+        name: Bechar Province
         files:
             - geojson
             - osm.pbf
@@ -6020,7 +6044,7 @@ elements:
     dz-09:
         id: dz-09
         file: DZ-09-latest
-        name: Blida
+        name: Blida Province
         files:
             - geojson
             - osm.pbf
@@ -6028,7 +6052,7 @@ elements:
     dz-10:
         id: dz-10
         file: DZ-10-latest
-        name: Bouira
+        name: Bouira Province
         files:
             - geojson
             - osm.pbf
@@ -6036,7 +6060,7 @@ elements:
     dz-11:
         id: dz-11
         file: DZ-11-latest
-        name: Tamanrasset
+        name: Tamanrasset Province
         files:
             - geojson
             - osm.pbf
@@ -6044,7 +6068,7 @@ elements:
     dz-12:
         id: dz-12
         file: DZ-12-latest
-        name: Tébessa
+        name: Tebessa Province
         files:
             - geojson
             - osm.pbf
@@ -6052,7 +6076,7 @@ elements:
     dz-13:
         id: dz-13
         file: DZ-13-latest
-        name: Tlemcen
+        name: Tlemcen Province
         files:
             - geojson
             - osm.pbf
@@ -6060,7 +6084,7 @@ elements:
     dz-14:
         id: dz-14
         file: DZ-14-latest
-        name: Tiaret
+        name: Tiaret Province
         files:
             - geojson
             - osm.pbf
@@ -6068,7 +6092,7 @@ elements:
     dz-15:
         id: dz-15
         file: DZ-15-latest
-        name: Tizi Ouzou
+        name: Tizi Ouzou Province
         files:
             - geojson
             - osm.pbf
@@ -6076,7 +6100,7 @@ elements:
     dz-16:
         id: dz-16
         file: DZ-16-latest
-        name: Algiers
+        name: Algiers Province
         files:
             - geojson
             - osm.pbf
@@ -6084,7 +6108,7 @@ elements:
     dz-17:
         id: dz-17
         file: DZ-17-latest
-        name: Djelfa
+        name: Djelfa Province
         files:
             - geojson
             - osm.pbf
@@ -6092,7 +6116,7 @@ elements:
     dz-18:
         id: dz-18
         file: DZ-18-latest
-        name: Jijel
+        name: Jijel Province
         files:
             - geojson
             - osm.pbf
@@ -6100,7 +6124,7 @@ elements:
     dz-19:
         id: dz-19
         file: DZ-19-latest
-        name: Setif
+        name: Setif Province
         files:
             - geojson
             - osm.pbf
@@ -6108,7 +6132,7 @@ elements:
     dz-20:
         id: dz-20
         file: DZ-20-latest
-        name: Saïda
+        name: Saida Province
         files:
             - geojson
             - osm.pbf
@@ -6116,7 +6140,7 @@ elements:
     dz-21:
         id: dz-21
         file: DZ-21-latest
-        name: Skikda
+        name: Skikda Province
         files:
             - geojson
             - osm.pbf
@@ -6124,7 +6148,7 @@ elements:
     dz-22:
         id: dz-22
         file: DZ-22-latest
-        name: Sidi Bel Abbès
+        name: Sidi Bel Abbes Province
         files:
             - geojson
             - osm.pbf
@@ -6132,7 +6156,7 @@ elements:
     dz-23:
         id: dz-23
         file: DZ-23-latest
-        name: Annaba
+        name: Annaba Province
         files:
             - geojson
             - osm.pbf
@@ -6140,7 +6164,7 @@ elements:
     dz-24:
         id: dz-24
         file: DZ-24-latest
-        name: Guelma
+        name: Guelma Province
         files:
             - geojson
             - osm.pbf
@@ -6148,7 +6172,7 @@ elements:
     dz-25:
         id: dz-25
         file: DZ-25-latest
-        name: Constantine
+        name: Constantine Province
         files:
             - geojson
             - osm.pbf
@@ -6156,7 +6180,7 @@ elements:
     dz-26:
         id: dz-26
         file: DZ-26-latest
-        name: Médéa
+        name: Medea Province
         files:
             - geojson
             - osm.pbf
@@ -6164,7 +6188,7 @@ elements:
     dz-27:
         id: dz-27
         file: DZ-27-latest
-        name: Mostaganem
+        name: Mostaganem Province
         files:
             - geojson
             - osm.pbf
@@ -6172,7 +6196,7 @@ elements:
     dz-28:
         id: dz-28
         file: DZ-28-latest
-        name: M'Sila
+        name: M'Sila Province
         files:
             - geojson
             - osm.pbf
@@ -6180,7 +6204,7 @@ elements:
     dz-29:
         id: dz-29
         file: DZ-29-latest
-        name: Mascara
+        name: Mascara Province
         files:
             - geojson
             - osm.pbf
@@ -6188,7 +6212,7 @@ elements:
     dz-30:
         id: dz-30
         file: DZ-30-latest
-        name: Ouargla
+        name: Ouargla Province
         files:
             - geojson
             - osm.pbf
@@ -6196,7 +6220,7 @@ elements:
     dz-31:
         id: dz-31
         file: DZ-31-latest
-        name: Oran
+        name: Oran Province
         files:
             - geojson
             - osm.pbf
@@ -6204,7 +6228,7 @@ elements:
     dz-32:
         id: dz-32
         file: DZ-32-latest
-        name: El Bayadh
+        name: El Bayadh Province
         files:
             - geojson
             - osm.pbf
@@ -6212,7 +6236,7 @@ elements:
     dz-33:
         id: dz-33
         file: DZ-33-latest
-        name: Illizi
+        name: Illizi Province
         files:
             - geojson
             - osm.pbf
@@ -6220,7 +6244,7 @@ elements:
     dz-34:
         id: dz-34
         file: DZ-34-latest
-        name: Bordj Bou Arreridj
+        name: Bordj Bou Arreridj Province
         files:
             - geojson
             - osm.pbf
@@ -6228,7 +6252,7 @@ elements:
     dz-35:
         id: dz-35
         file: DZ-35-latest
-        name: Boumerdes
+        name: Boumerdes Province
         files:
             - geojson
             - osm.pbf
@@ -6236,7 +6260,7 @@ elements:
     dz-36:
         id: dz-36
         file: DZ-36-latest
-        name: El Tarf
+        name: El Tarf Province
         files:
             - geojson
             - osm.pbf
@@ -6244,7 +6268,7 @@ elements:
     dz-37:
         id: dz-37
         file: DZ-37-latest
-        name: Tinduf
+        name: Tindouf Province
         files:
             - geojson
             - osm.pbf
@@ -6252,7 +6276,7 @@ elements:
     dz-38:
         id: dz-38
         file: DZ-38-latest
-        name: Tissemsilt
+        name: Tissemsilt Province
         files:
             - geojson
             - osm.pbf
@@ -6260,7 +6284,7 @@ elements:
     dz-39:
         id: dz-39
         file: DZ-39-latest
-        name: El Oued
+        name: El Oued Province
         files:
             - geojson
             - osm.pbf
@@ -6268,7 +6292,7 @@ elements:
     dz-40:
         id: dz-40
         file: DZ-40-latest
-        name: Khenchela
+        name: Khenchela Province
         files:
             - geojson
             - osm.pbf
@@ -6276,7 +6300,7 @@ elements:
     dz-41:
         id: dz-41
         file: DZ-41-latest
-        name: Souk Ahras
+        name: Souk Ahras Province
         files:
             - geojson
             - osm.pbf
@@ -6284,7 +6308,7 @@ elements:
     dz-42:
         id: dz-42
         file: DZ-42-latest
-        name: Tipaza
+        name: Tipaza Province
         files:
             - geojson
             - osm.pbf
@@ -6292,7 +6316,7 @@ elements:
     dz-43:
         id: dz-43
         file: DZ-43-latest
-        name: Mila
+        name: Mila Province
         files:
             - geojson
             - osm.pbf
@@ -6300,7 +6324,7 @@ elements:
     dz-44:
         id: dz-44
         file: DZ-44-latest
-        name: Aïn Defla
+        name: Ain Defla Province
         files:
             - geojson
             - osm.pbf
@@ -6308,7 +6332,7 @@ elements:
     dz-45:
         id: dz-45
         file: DZ-45-latest
-        name: Naâma
+        name: Naama Province
         files:
             - geojson
             - osm.pbf
@@ -6316,7 +6340,7 @@ elements:
     dz-46:
         id: dz-46
         file: DZ-46-latest
-        name: Aïn Témouchent
+        name: Ain Temouchent Province
         files:
             - geojson
             - osm.pbf
@@ -6324,7 +6348,7 @@ elements:
     dz-47:
         id: dz-47
         file: DZ-47-latest
-        name: Ghardaia
+        name: Ghardaia Province
         files:
             - geojson
             - osm.pbf
@@ -6332,7 +6356,7 @@ elements:
     dz-48:
         id: dz-48
         file: DZ-48-latest
-        name: Relizane
+        name: Relizane Province
         files:
             - geojson
             - osm.pbf
@@ -6348,7 +6372,7 @@ elements:
     dz-50:
         id: dz-50
         file: DZ-50-latest
-        name: Bordj Badji Mokhtar
+        name: Bordj Badji Mokhtar Province
         files:
             - geojson
             - osm.pbf
@@ -6356,7 +6380,7 @@ elements:
     dz-51:
         id: dz-51
         file: DZ-51-latest
-        name: Ouled Djellal
+        name: Ouled Djellal Province
         files:
             - geojson
             - osm.pbf
@@ -6364,7 +6388,7 @@ elements:
     dz-52:
         id: dz-52
         file: DZ-52-latest
-        name: Beni Abbes
+        name: Beni Abbes Province
         files:
             - geojson
             - osm.pbf
@@ -6372,7 +6396,7 @@ elements:
     dz-53:
         id: dz-53
         file: DZ-53-latest
-        name: In Salah
+        name: In Salah Province
         files:
             - geojson
             - osm.pbf
@@ -6380,7 +6404,7 @@ elements:
     dz-54:
         id: dz-54
         file: DZ-54-latest
-        name: In Guezzam
+        name: In Guezzam Province
         files:
             - geojson
             - osm.pbf
@@ -6388,7 +6412,7 @@ elements:
     dz-55:
         id: dz-55
         file: DZ-55-latest
-        name: Touggourt
+        name: Touggourt Province
         files:
             - geojson
             - osm.pbf
@@ -6396,7 +6420,7 @@ elements:
     dz-56:
         id: dz-56
         file: DZ-56-latest
-        name: Djanet
+        name: Djanet Province
         files:
             - geojson
             - osm.pbf
@@ -6404,7 +6428,7 @@ elements:
     dz-57:
         id: dz-57
         file: DZ-57-latest
-        name: El M'Ghair
+        name: El M'Ghair Province
         files:
             - geojson
             - osm.pbf
@@ -6412,7 +6436,7 @@ elements:
     dz-58:
         id: dz-58
         file: DZ-58-latest
-        name: El Menia
+        name: El Meniaa Province
         files:
             - geojson
             - osm.pbf
@@ -6420,7 +6444,7 @@ elements:
     dz-59:
         id: dz-59
         file: DZ-59-latest
-        name: Aflou
+        name: Aflou Province
         files:
             - geojson
             - osm.pbf
@@ -6428,7 +6452,7 @@ elements:
     dz-60:
         id: dz-60
         file: DZ-60-latest
-        name: Barika
+        name: Barika Province
         files:
             - geojson
             - osm.pbf
@@ -6436,7 +6460,7 @@ elements:
     dz-61:
         id: dz-61
         file: DZ-61-latest
-        name: El Kantara
+        name: El Kantara Province
         files:
             - geojson
             - osm.pbf
@@ -6444,7 +6468,7 @@ elements:
     dz-62:
         id: dz-62
         file: DZ-62-latest
-        name: Bir El Ater
+        name: Bir El Ater Province
         files:
             - geojson
             - osm.pbf
@@ -6452,7 +6476,7 @@ elements:
     dz-64:
         id: dz-64
         file: DZ-64-latest
-        name: Ksar Chellala
+        name: Ksar Chellala Province
         files:
             - geojson
             - osm.pbf
@@ -6460,7 +6484,7 @@ elements:
     dz-65:
         id: dz-65
         file: DZ-65-latest
-        name: Aïn Oussara
+        name: Ain Oussara Province
         files:
             - geojson
             - osm.pbf
@@ -6468,7 +6492,7 @@ elements:
     dz-66:
         id: dz-66
         file: DZ-66-latest
-        name: Messaad
+        name: Messaad Province
         files:
             - geojson
             - osm.pbf
@@ -7380,7 +7404,7 @@ elements:
     et-sw:
         id: et-sw
         file: ET-SW-latest
-        name: South West Ethiopia Peoples
+        name: Southwest Ethiopia Regional State
         files:
             - geojson
             - osm.pbf
@@ -7772,7 +7796,7 @@ elements:
     fr-ges:
         id: fr-ges
         file: FR-GES-latest
-        name: Grand Est
+        name: Great East
         files:
             - geojson
             - osm.pbf
@@ -8353,6 +8377,14 @@ elements:
             - geojson
             - osm.pbf
             - poly
+    gm-k:
+        id: gm-k
+        file: GM-K-latest
+        name: Kanifing Municipal Council
+        files:
+            - geojson
+            - osm.pbf
+            - poly
     gm-l:
         id: gm-l
         file: GM-L-latest
@@ -8556,7 +8588,7 @@ elements:
     gr-f:
         id: gr-f
         file: GR-F-latest
-        name: Ioanian Islands
+        name: Ionian Islands
         files:
             - geojson
             - osm.pbf
@@ -9353,58 +9385,162 @@ elements:
             - geojson
             - osm.pbf
             - poly
-    hu-hu10:
-        id: hu-hu10
-        file: HU-HU10-latest
-        name: Central Hungary
+    hu-ba:
+        id: hu-ba
+        file: HU-BA-latest
+        name: Baranya
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu21:
-        id: hu-hu21
-        file: HU-HU21-latest
-        name: Central Transdanubia
+    hu-be:
+        id: hu-be
+        file: HU-BE-latest
+        name: Békés
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu22:
-        id: hu-hu22
-        file: HU-HU22-latest
-        name: Western Transdanubia
+    hu-bk:
+        id: hu-bk
+        file: HU-BK-latest
+        name: Bács-Kiskun
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu23:
-        id: hu-hu23
-        file: HU-HU23-latest
-        name: Southern Transdanubia
+    hu-bu:
+        id: hu-bu
+        file: HU-BU-latest
+        name: Budapest
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu31:
-        id: hu-hu31
-        file: HU-HU31-latest
-        name: North Hungary
+    hu-bz:
+        id: hu-bz
+        file: HU-BZ-latest
+        name: Borsod-Abaúj-Zemplén
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu32:
-        id: hu-hu32
-        file: HU-HU32-latest
-        name: North Great Plain
+    hu-cs:
+        id: hu-cs
+        file: HU-CS-latest
+        name: Csongrád-Csanád
         files:
             - geojson
             - osm.pbf
             - poly
-    hu-hu33:
-        id: hu-hu33
-        file: HU-HU33-latest
-        name: South Great Plain
+    hu-fe:
+        id: hu-fe
+        file: HU-FE-latest
+        name: Fejér
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-gs:
+        id: hu-gs
+        file: HU-GS-latest
+        name: Győr-Moson-Sopron
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-hb:
+        id: hu-hb
+        file: HU-HB-latest
+        name: Hajdú-Bihar
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-he:
+        id: hu-he
+        file: HU-HE-latest
+        name: Heves
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-jn:
+        id: hu-jn
+        file: HU-JN-latest
+        name: Jász-Nagykun-Szolnok
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-ke:
+        id: hu-ke
+        file: HU-KE-latest
+        name: Komárom-Esztergom
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-no:
+        id: hu-no
+        file: HU-NO-latest
+        name: Nógrád
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-pe:
+        id: hu-pe
+        file: HU-PE-latest
+        name: Pest
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-so:
+        id: hu-so
+        file: HU-SO-latest
+        name: Somogy
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-sz:
+        id: hu-sz
+        file: HU-SZ-latest
+        name: Szabolcs-Szatmár-Bereg
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-to:
+        id: hu-to
+        file: HU-TO-latest
+        name: Tolna
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-va:
+        id: hu-va
+        file: HU-VA-latest
+        name: Vas
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-ve:
+        id: hu-ve
+        file: HU-VE-latest
+        name: Veszprém
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    hu-za:
+        id: hu-za
+        file: HU-ZA-latest
+        name: Zala
         files:
             - geojson
             - osm.pbf
@@ -10964,7 +11100,7 @@ elements:
     jo-ka:
         id: jo-ka
         file: JO-KA-latest
-        name: Karak
+        name: Karak Governorate
         files:
             - geojson
             - osm.pbf
@@ -13460,7 +13596,7 @@ elements:
     lv-007:
         id: lv-007
         file: LV-007-latest
-        name: Alūksnes novads
+        name: Alūksne Municipality
         files:
             - geojson
             - osm.pbf
@@ -13468,7 +13604,7 @@ elements:
     lv-011:
         id: lv-011
         file: LV-011-latest
-        name: Ādažu novads
+        name: Ādaži Municipality
         files:
             - geojson
             - osm.pbf
@@ -13476,7 +13612,7 @@ elements:
     lv-015:
         id: lv-015
         file: LV-015-latest
-        name: Balvu novads
+        name: Balvi Municipality
         files:
             - geojson
             - osm.pbf
@@ -13484,7 +13620,7 @@ elements:
     lv-016:
         id: lv-016
         file: LV-016-latest
-        name: Bauskas novads
+        name: Bauska Municipality
         files:
             - geojson
             - osm.pbf
@@ -13492,7 +13628,7 @@ elements:
     lv-022:
         id: lv-022
         file: LV-022-latest
-        name: Cēsu novads
+        name: Cēsis Municipality
         files:
             - geojson
             - osm.pbf
@@ -13500,7 +13636,7 @@ elements:
     lv-026:
         id: lv-026
         file: LV-026-latest
-        name: Dobeles novads
+        name: Dobele Municipality
         files:
             - geojson
             - osm.pbf
@@ -13508,7 +13644,7 @@ elements:
     lv-033:
         id: lv-033
         file: LV-033-latest
-        name: Gulbenes novads
+        name: Gulbene Municipality
         files:
             - geojson
             - osm.pbf
@@ -13516,7 +13652,7 @@ elements:
     lv-041:
         id: lv-041
         file: LV-041-latest
-        name: Jelgavas novads
+        name: Jelgava Municipality
         files:
             - geojson
             - osm.pbf
@@ -13524,7 +13660,7 @@ elements:
     lv-042:
         id: lv-042
         file: LV-042-latest
-        name: Jēkabpils novads
+        name: Jēkabpils Municipality
         files:
             - geojson
             - osm.pbf
@@ -13532,7 +13668,7 @@ elements:
     lv-047:
         id: lv-047
         file: LV-047-latest
-        name: Krāslavas novads
+        name: Krāslava Municipality
         files:
             - geojson
             - osm.pbf
@@ -13540,7 +13676,7 @@ elements:
     lv-050:
         id: lv-050
         file: LV-050-latest
-        name: Kuldīgas novads
+        name: Kuldīga Municipality
         files:
             - geojson
             - osm.pbf
@@ -13548,7 +13684,7 @@ elements:
     lv-052:
         id: lv-052
         file: LV-052-latest
-        name: Ķekavas novads
+        name: Ķekava Municipality
         files:
             - geojson
             - osm.pbf
@@ -13556,7 +13692,7 @@ elements:
     lv-054:
         id: lv-054
         file: LV-054-latest
-        name: Limbažu novads
+        name: Limbaži Municipality
         files:
             - geojson
             - osm.pbf
@@ -13564,7 +13700,7 @@ elements:
     lv-056:
         id: lv-056
         file: LV-056-latest
-        name: Līvānu novads
+        name: Līvāni Municipality
         files:
             - geojson
             - osm.pbf
@@ -13572,7 +13708,7 @@ elements:
     lv-058:
         id: lv-058
         file: LV-058-latest
-        name: Ludzas novads
+        name: Ludza Municipality
         files:
             - geojson
             - osm.pbf
@@ -13588,7 +13724,7 @@ elements:
     lv-062:
         id: lv-062
         file: LV-062-latest
-        name: Mārupes novads
+        name: Mārupe Municipality
         files:
             - geojson
             - osm.pbf
@@ -13596,7 +13732,7 @@ elements:
     lv-067:
         id: lv-067
         file: LV-067-latest
-        name: Ogres novads
+        name: Ogre Municipality
         files:
             - geojson
             - osm.pbf
@@ -13604,7 +13740,7 @@ elements:
     lv-068:
         id: lv-068
         file: LV-068-latest
-        name: Olaines novads
+        name: Olaine Municipality
         files:
             - geojson
             - osm.pbf
@@ -13612,7 +13748,7 @@ elements:
     lv-073:
         id: lv-073
         file: LV-073-latest
-        name: Preiļu novads
+        name: Preiļi Municipality
         files:
             - geojson
             - osm.pbf
@@ -13620,7 +13756,7 @@ elements:
     lv-077:
         id: lv-077
         file: LV-077-latest
-        name: Rēzeknes novads
+        name: Rēzekne Municipality
         files:
             - geojson
             - osm.pbf
@@ -13628,7 +13764,7 @@ elements:
     lv-080:
         id: lv-080
         file: LV-080-latest
-        name: Ropažu novads
+        name: Ropaži Municipality
         files:
             - geojson
             - osm.pbf
@@ -13636,7 +13772,7 @@ elements:
     lv-087:
         id: lv-087
         file: LV-087-latest
-        name: Salaspils novads
+        name: Salaspils Municipality
         files:
             - geojson
             - osm.pbf
@@ -13644,7 +13780,7 @@ elements:
     lv-088:
         id: lv-088
         file: LV-088-latest
-        name: Saldus novads
+        name: Saldus Municipality
         files:
             - geojson
             - osm.pbf
@@ -13652,7 +13788,7 @@ elements:
     lv-089:
         id: lv-089
         file: LV-089-latest
-        name: Saulkrastu novads
+        name: Saulkrasti Municipality
         files:
             - geojson
             - osm.pbf
@@ -13660,7 +13796,7 @@ elements:
     lv-091:
         id: lv-091
         file: LV-091-latest
-        name: Siguldas novads
+        name: Sigulda Municipality
         files:
             - geojson
             - osm.pbf
@@ -13668,7 +13804,7 @@ elements:
     lv-094:
         id: lv-094
         file: LV-094-latest
-        name: Smiltenes novads
+        name: Smiltene Municipality
         files:
             - geojson
             - osm.pbf
@@ -13684,7 +13820,7 @@ elements:
     lv-099:
         id: lv-099
         file: LV-099-latest
-        name: Tukuma novads
+        name: Tukums Municipality
         files:
             - geojson
             - osm.pbf
@@ -13692,7 +13828,7 @@ elements:
     lv-101:
         id: lv-101
         file: LV-101-latest
-        name: Valkas novads
+        name: Valka Municipality
         files:
             - geojson
             - osm.pbf
@@ -13700,7 +13836,7 @@ elements:
     lv-106:
         id: lv-106
         file: LV-106-latest
-        name: Ventspils novads
+        name: Ventspils Municipality
         files:
             - geojson
             - osm.pbf
@@ -13708,7 +13844,7 @@ elements:
     lv-111:
         id: lv-111
         file: LV-111-latest
-        name: Augšdaugavas novads
+        name: Augšdaugava Municipality
         files:
             - geojson
             - osm.pbf
@@ -13724,7 +13860,7 @@ elements:
     lv-113:
         id: lv-113
         file: LV-113-latest
-        name: Valmieras novads
+        name: Valmiera Municipality
         files:
             - geojson
             - osm.pbf
@@ -14761,6 +14897,78 @@ elements:
             - geojson
             - osm.pbf
             - poly
+    ml-11:
+        id: ml-11
+        file: ML-11-latest
+        name: Nioro Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-12:
+        id: ml-12
+        file: ML-12-latest
+        name: Kita Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-13:
+        id: ml-13
+        file: ML-13-latest
+        name: Dioïla Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-14:
+        id: ml-14
+        file: ML-14-latest
+        name: Nara Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-15:
+        id: ml-15
+        file: ML-15-latest
+        name: Bougouni Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-16:
+        id: ml-16
+        file: ML-16-latest
+        name: Koutiala Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-17:
+        id: ml-17
+        file: ML-17-latest
+        name: San Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-18:
+        id: ml-18
+        file: ML-18-latest
+        name: Douentza Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
+    ml-19:
+        id: ml-19
+        file: ML-19-latest
+        name: Bandiagara Region
+        files:
+            - geojson
+            - osm.pbf
+            - poly
     ml-bko:
         id: ml-bko
         file: ML-BKO-latest
@@ -14852,7 +15060,7 @@ elements:
     mm-13:
         id: mm-13
         file: MM-13-latest
-        name: ကရင်ပြည်နယ်
+        name: Kayin State
         files:
             - geojson
             - osm.pbf
